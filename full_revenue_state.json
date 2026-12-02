@@ -1,16 +1,12 @@
 {
   "podawaa": {
     "name": "Podawaa",
-    "mrr": 59209,
+    "mrr": 59510,
     "founded": "2024-06-27",
     "for_sale": false,
     "category": "Social Media",
-    "growth_mrr_30d": -2.4858885635410615,
+    "growth_mrr_30d": -2.7943741779343503,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 65619
-      },
       {
         "t": 1792165983,
         "mrr": 66430
@@ -366,23 +362,23 @@
       {
         "t": 1796086024,
         "mrr": 59209
+      },
+      {
+        "t": 1796205309,
+        "mrr": 59510
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "white-glove-content": {
     "name": "White Glove Content",
-    "mrr": 51638,
+    "mrr": 50896,
     "founded": "2026-04-17",
     "for_sale": true,
     "category": "Content Creation",
-    "growth_mrr_30d": -18.77658126215943,
+    "growth_mrr_30d": -19.995114474250112,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 71406
-      },
       {
         "t": 1792165983,
         "mrr": 71392
@@ -738,23 +734,23 @@
       {
         "t": 1796086024,
         "mrr": 51638
+      },
+      {
+        "t": 1796205309,
+        "mrr": 50896
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "project-a": {
     "name": "Project A",
-    "mrr": 63323,
+    "mrr": 64427,
     "founded": null,
     "for_sale": true,
     "category": "Entertainment",
-    "growth_mrr_30d": 4.4469973873113116,
+    "growth_mrr_30d": 6.219627360814262,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 63782
-      },
       {
         "t": 1792165983,
         "mrr": 63786
@@ -1110,23 +1106,23 @@
       {
         "t": 1796086024,
         "mrr": 63323
+      },
+      {
+        "t": 1796205309,
+        "mrr": 64427
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "1lookup": {
     "name": "1Lookup",
-    "mrr": 239044,
+    "mrr": 247168,
     "founded": "2022-01-19",
     "for_sale": true,
     "category": "SaaS",
-    "growth_mrr_30d": -12.221327857127747,
+    "growth_mrr_30d": -10.089259987813223,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 264931
-      },
       {
         "t": 1792165983,
         "mrr": 265181
@@ -1482,9 +1478,13 @@
       {
         "t": 1796086024,
         "mrr": 239044
+      },
+      {
+        "t": 1796205309,
+        "mrr": 247168
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "prosp": {
@@ -1495,10 +1495,6 @@
     "category": "Artificial Intelligence",
     "growth_mrr_30d": null,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 128005
-      },
       {
         "t": 1792165983,
         "mrr": 128005
@@ -1854,23 +1850,23 @@
       {
         "t": 1796086024,
         "mrr": 128005
+      },
+      {
+        "t": 1796205309,
+        "mrr": 128005
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "speel-co": {
     "name": "Speel.co",
-    "mrr": 62586,
+    "mrr": 62153,
     "founded": "2025-08-30",
     "for_sale": true,
     "category": "SaaS",
-    "growth_mrr_30d": -4.180379270095522,
+    "growth_mrr_30d": -4.8432996963732595,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 65720
-      },
       {
         "t": 1792165983,
         "mrr": 65720
@@ -2226,23 +2222,23 @@
       {
         "t": 1796086024,
         "mrr": 62586
+      },
+      {
+        "t": 1796205309,
+        "mrr": 62153
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "postiz": {
     "name": "Postiz",
-    "mrr": 492671,
+    "mrr": 499998,
     "founded": "2024-07-24",
     "for_sale": false,
     "category": "Social Media",
-    "growth_mrr_30d": 42.77636446448966,
+    "growth_mrr_30d": 40.59663748185094,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 274147
-      },
       {
         "t": 1792165983,
         "mrr": 275169
@@ -2598,9 +2594,13 @@
       {
         "t": 1796086024,
         "mrr": 492671
+      },
+      {
+        "t": 1796205309,
+        "mrr": 499998
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "kibu": {
@@ -2611,10 +2611,6 @@
     "category": "Education",
     "growth_mrr_30d": 52.82579616374884,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 234318
-      },
       {
         "t": 1792165983,
         "mrr": 234318
@@ -2970,23 +2966,23 @@
       {
         "t": 1796086024,
         "mrr": 234318
+      },
+      {
+        "t": 1796205309,
+        "mrr": 234318
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "aeo-engine": {
     "name": "AEO Engine",
-    "mrr": 195710,
+    "mrr": 196707,
     "founded": "2018-06-28",
     "for_sale": false,
     "category": "Artificial Intelligence",
-    "growth_mrr_30d": 9.629763031423186,
+    "growth_mrr_30d": 9.2112630467678,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 157959
-      },
       {
         "t": 1792165983,
         "mrr": 157442
@@ -3342,9 +3338,13 @@
       {
         "t": 1796086024,
         "mrr": 195710
+      },
+      {
+        "t": 1796205309,
+        "mrr": 196707
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "codedex": {
@@ -3353,12 +3353,8 @@
     "founded": "2022-11-07",
     "for_sale": false,
     "category": "Education",
-    "growth_mrr_30d": -3.54406484202867,
+    "growth_mrr_30d": -3.4305784751638027,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 84016
-      },
       {
         "t": 1792165983,
         "mrr": 83920
@@ -3714,23 +3710,23 @@
       {
         "t": 1796086024,
         "mrr": 78589
+      },
+      {
+        "t": 1796205309,
+        "mrr": 78589
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "cometly": {
     "name": "Cometly",
-    "mrr": 190797,
+    "mrr": 188461,
     "founded": "2020-10-27",
     "for_sale": false,
     "category": "Analytics",
-    "growth_mrr_30d": -3.7619306023233428,
+    "growth_mrr_30d": -4.673997849456038,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 200713
-      },
       {
         "t": 1792165983,
         "mrr": 200563
@@ -4086,9 +4082,13 @@
       {
         "t": 1796086024,
         "mrr": 190797
+      },
+      {
+        "t": 1796205309,
+        "mrr": 188461
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "dropkiller": {
@@ -4100,10 +4100,6 @@
     "growth_mrr_30d": 30.144478566678508,
     "history": [
       {
-        "t": 1792118082,
-        "mrr": 60178
-      },
-      {
         "t": 1792165983,
         "mrr": 60178
       },
@@ -4458,9 +4454,13 @@
       {
         "t": 1796086024,
         "mrr": 60178
+      },
+      {
+        "t": 1796205309,
+        "mrr": 60178
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "llm-gateway": {
@@ -4472,10 +4472,6 @@
     "growth_mrr_30d": 22.452660054102797,
     "history": [
       {
-        "t": 1792118082,
-        "mrr": 78764
-      },
-      {
         "t": 1792165983,
         "mrr": 78764
       },
@@ -4830,9 +4826,13 @@
       {
         "t": 1796086024,
         "mrr": 78764
+      },
+      {
+        "t": 1796205309,
+        "mrr": 78764
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "adspirer": {
@@ -4844,10 +4844,6 @@
     "growth_mrr_30d": 30.023341338342362,
     "history": [
       {
-        "t": 1792118082,
-        "mrr": 54683
-      },
-      {
         "t": 1792165983,
         "mrr": 54683
       },
@@ -5202,9 +5198,13 @@
       {
         "t": 1796086024,
         "mrr": 54683
+      },
+      {
+        "t": 1796205309,
+        "mrr": 54683
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "supergrow": {
@@ -5216,10 +5216,6 @@
     "growth_mrr_30d": 24.933387154016884,
     "history": [
       {
-        "t": 1792118082,
-        "mrr": 79478
-      },
-      {
         "t": 1792165983,
         "mrr": 79478
       },
@@ -5574,9 +5570,13 @@
       {
         "t": 1796086024,
         "mrr": 79478
+      },
+      {
+        "t": 1796205309,
+        "mrr": 79478
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "rankai": {
@@ -5588,10 +5588,6 @@
     "growth_mrr_30d": 26.91803595201912,
     "history": [
       {
-        "t": 1792118082,
-        "mrr": 56532
-      },
-      {
         "t": 1792165983,
         "mrr": 56532
       },
@@ -5946,9 +5942,13 @@
       {
         "t": 1796086024,
         "mrr": 56532
+      },
+      {
+        "t": 1796205309,
+        "mrr": 56532
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "stan": {
@@ -5960,10 +5960,6 @@
     "growth_mrr_30d": 0.42784466426209566,
     "history": [
       {
-        "t": 1792118082,
-        "mrr": 3569654
-      },
-      {
         "t": 1792165983,
         "mrr": 3569654
       },
@@ -6318,23 +6314,23 @@
       {
         "t": 1796086024,
         "mrr": 3569654
+      },
+      {
+        "t": 1796205309,
+        "mrr": 3569654
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "brand-on-demand-inc": {
     "name": "Brand On Demand, Inc.",
-    "mrr": 173338,
+    "mrr": 173235,
     "founded": "2017-06-11",
     "for_sale": false,
     "category": "E-commerce",
-    "growth_mrr_30d": -2.659467432638185,
+    "growth_mrr_30d": -2.638577047405186,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 179300
-      },
       {
         "t": 1792165983,
         "mrr": 179874
@@ -6690,23 +6686,23 @@
       {
         "t": 1796086024,
         "mrr": 173338
+      },
+      {
+        "t": 1796205309,
+        "mrr": 173235
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "upscale-system-llc": {
     "name": "Upscale System LLC",
-    "mrr": 123029,
+    "mrr": 123263,
     "founded": "2023-03-31",
     "for_sale": false,
     "category": "Artificial Intelligence",
-    "growth_mrr_30d": 8.492317243337604,
+    "growth_mrr_30d": 5.651215553968947,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 99961
-      },
       {
         "t": 1792165983,
         "mrr": 100201
@@ -7062,23 +7058,23 @@
       {
         "t": 1796086024,
         "mrr": 123029
+      },
+      {
+        "t": 1796205309,
+        "mrr": 123263
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "promptwise": {
     "name": "Promptwise",
-    "mrr": 67113,
+    "mrr": 67721,
     "founded": "2025-12-18",
     "for_sale": false,
     "category": "Artificial Intelligence",
-    "growth_mrr_30d": 0.6003327687257574,
+    "growth_mrr_30d": 0.36978165097505206,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 60031
-      },
       {
         "t": 1792165983,
         "mrr": 60306
@@ -7434,9 +7430,13 @@
       {
         "t": 1796086024,
         "mrr": 67113
+      },
+      {
+        "t": 1796205309,
+        "mrr": 67721
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "superfruits": {
@@ -7447,10 +7447,6 @@
     "category": null,
     "growth_mrr_30d": -2.3799548248243534,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 424368
-      },
       {
         "t": 1792165983,
         "mrr": 424368
@@ -7806,23 +7802,23 @@
       {
         "t": 1796086024,
         "mrr": 424368
+      },
+      {
+        "t": 1796205309,
+        "mrr": 424368
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "windmill-growth-llc": {
     "name": "Windmill Growth, LLC",
-    "mrr": 112047,
+    "mrr": 108447,
     "founded": "2024-05-15",
     "for_sale": false,
     "category": "Marketing",
-    "growth_mrr_30d": -5.998473115934126,
+    "growth_mrr_30d": -9.018683356124734,
     "history": [
-      {
-        "t": 1792118082,
-        "mrr": 119047
-      },
       {
         "t": 1792165983,
         "mrr": 119047
@@ -8178,18 +8174,22 @@
       {
         "t": 1796086024,
         "mrr": 112047
+      },
+      {
+        "t": 1796205309,
+        "mrr": 108447
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "iker": {
     "name": "Gomotion AI",
-    "mrr": 65448,
+    "mrr": 65109,
     "founded": "2026-07-16",
     "for_sale": false,
     "category": null,
-    "growth_mrr_30d": -8.009314136591723,
+    "growth_mrr_30d": -9.650307599796479,
     "history": [
       {
         "t": 1792377687,
@@ -8526,18 +8526,22 @@
       {
         "t": 1796086024,
         "mrr": 65448
+      },
+      {
+        "t": 1796205309,
+        "mrr": 65109
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": 1792377687
   },
   "boothie": {
     "name": "Boothie: AI Photo Editor",
-    "mrr": 60855,
+    "mrr": 66420,
     "founded": "2026-06-23",
     "for_sale": true,
     "category": "Mobile Apps",
-    "growth_mrr_30d": 11.0574032130937,
+    "growth_mrr_30d": 19.94140245856866,
     "history": [
       {
         "t": 1792433159,
@@ -8870,18 +8874,22 @@
       {
         "t": 1796086024,
         "mrr": 60855
+      },
+      {
+        "t": 1796205309,
+        "mrr": 66420
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "vidai-llc": {
     "name": "Vid.AI",
-    "mrr": 55803,
+    "mrr": 56305,
     "founded": "2024-09-24",
     "for_sale": true,
     "category": "Artificial Intelligence",
-    "growth_mrr_30d": 14.401909298090388,
+    "growth_mrr_30d": 12.39268824573461,
     "history": [
       {
         "t": 1793732086,
@@ -9094,18 +9102,22 @@
       {
         "t": 1796086024,
         "mrr": 55803
+      },
+      {
+        "t": 1796205309,
+        "mrr": 56305
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "aisdr-inc": {
     "name": "AiSDR INC.",
-    "mrr": 168095,
+    "mrr": 166319,
     "founded": "2023-07-17",
     "for_sale": false,
     "category": "Artificial Intelligence",
-    "growth_mrr_30d": -15.232092595940527,
+    "growth_mrr_30d": -16.035647490006628,
     "history": [
       {
         "t": 1793906293,
@@ -9302,9 +9314,13 @@
       {
         "t": 1796086024,
         "mrr": 168095
+      },
+      {
+        "t": 1796205309,
+        "mrr": 166319
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "dm-champ": {
@@ -9466,18 +9482,22 @@
       {
         "t": 1796086024,
         "mrr": 135927
+      },
+      {
+        "t": 1796205309,
+        "mrr": 135927
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "rank-prompt": {
     "name": "Rank Prompt",
-    "mrr": 54710,
+    "mrr": 54730,
     "founded": "2025-05-15",
     "for_sale": false,
     "category": "Artificial Intelligence",
-    "growth_mrr_30d": 29.340945761449678,
+    "growth_mrr_30d": 29.388227923662953,
     "history": [
       {
         "t": 1794946741,
@@ -9586,18 +9606,22 @@
       {
         "t": 1796086024,
         "mrr": 54710
+      },
+      {
+        "t": 1796205309,
+        "mrr": 54730
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": 1794946741
   },
   "conductor": {
     "name": "Conductor",
-    "mrr": 52821,
+    "mrr": 53047,
     "founded": "2022-07-31",
     "for_sale": true,
     "category": "Developer Tools",
-    "growth_mrr_30d": 15.380078636959372,
+    "growth_mrr_30d": 15.924388111888113,
     "history": [
       {
         "t": 1795065799,
@@ -9694,18 +9718,22 @@
       {
         "t": 1796086024,
         "mrr": 52821
+      },
+      {
+        "t": 1796205309,
+        "mrr": 53047
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "kolbo-ai": {
     "name": "Kolbo.AI",
-    "mrr": 53704,
+    "mrr": 53564,
     "founded": "2025-01-17",
     "for_sale": false,
     "category": "Artificial Intelligence",
-    "growth_mrr_30d": 37.80804899856026,
+    "growth_mrr_30d": 34.66568673624497,
     "history": [
       {
         "t": 1795556926,
@@ -9758,18 +9786,22 @@
       {
         "t": 1796086024,
         "mrr": 53704
+      },
+      {
+        "t": 1796205309,
+        "mrr": 53564
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": 1795556926
   },
   "post-bridge": {
     "name": "POST BRIDGE",
-    "mrr": 50486,
+    "mrr": 50461,
     "founded": "2024-09-30",
     "for_sale": false,
     "category": "Social Media",
-    "growth_mrr_30d": 1.626444484330199,
+    "growth_mrr_30d": 2.1774088766871587,
     "history": [
       {
         "t": 1795811512,
@@ -9798,41 +9830,69 @@
       {
         "t": 1796086024,
         "mrr": 50486
+      },
+      {
+        "t": 1796205309,
+        "mrr": 50461
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "polifly": {
     "name": "Polifly",
-    "mrr": 328889,
+    "mrr": 327840,
     "founded": "2026-04-21",
     "for_sale": true,
     "category": "Artificial Intelligence",
-    "growth_mrr_30d": 417.33922350707815,
+    "growth_mrr_30d": 415.69013464091233,
     "history": [
       {
         "t": 1796086024,
         "mrr": 328889
+      },
+      {
+        "t": 1796205309,
+        "mrr": 327840
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": null
   },
   "uhoh-com": {
     "name": "uhoh.com",
-    "mrr": 50420,
+    "mrr": 50423,
     "founded": "2025-06-18",
     "for_sale": false,
     "category": "Customer Support",
-    "growth_mrr_30d": 15.71479419877419,
+    "growth_mrr_30d": 15.729263146987815,
     "history": [
       {
         "t": 1796086024,
         "mrr": 50420
+      },
+      {
+        "t": 1796205309,
+        "mrr": 50423
       }
     ],
-    "last_seen_t": 1796086024,
+    "last_seen_t": 1796205309,
     "last_alert_t": 1796086024
+  },
+  "dataexpert-techcreator": {
+    "name": "DataExpert / TechCreator",
+    "mrr": 50170,
+    "founded": "2023-03-22",
+    "for_sale": false,
+    "category": "Education",
+    "growth_mrr_30d": -5.755525803761179,
+    "history": [
+      {
+        "t": 1796205309,
+        "mrr": 50170
+      }
+    ],
+    "last_seen_t": 1796205309,
+    "last_alert_t": null
   }
 }
