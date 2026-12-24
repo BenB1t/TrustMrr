@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T18:30:36.386572+00:00",
+  "generated_at": "2026-12-24T04:26:08.951982+00:00",
   "total_startups": 33,
-  "total_mrr_usd": 78252.33,
+  "total_mrr_usd": 78228.5,
   "startups": [
     {
       "slug": "stan",
@@ -15,9 +15,9 @@
     {
       "slug": "polifly",
       "name": "Polifly",
-      "mrr_usd": 4138.54,
+      "mrr_usd": 4135.99,
       "age_months": 8.1,
-      "velocity_usd": 510.93,
+      "velocity_usd": 510.62,
       "for_sale": true,
       "url": "https://trustmrr.com/startup/polifly"
     },
@@ -33,27 +33,27 @@
     {
       "slug": "postiz",
       "name": "Postiz",
-      "mrr_usd": 5743.33,
+      "mrr_usd": 5754.72,
       "age_months": 29.0,
-      "velocity_usd": 198.05,
+      "velocity_usd": 198.44,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/postiz"
     },
     {
       "slug": "directroles",
       "name": "DirectRoles",
-      "mrr_usd": 703.54,
-      "age_months": 5.3,
-      "velocity_usd": 132.74,
+      "mrr_usd": 709.42,
+      "age_months": 5.4,
+      "velocity_usd": 131.37,
       "for_sale": true,
       "url": "https://trustmrr.com/startup/directroles"
     },
     {
       "slug": "iker",
       "name": "Gomotion AI",
-      "mrr_usd": 536.21,
+      "mrr_usd": 536.39,
       "age_months": 5.3,
-      "velocity_usd": 101.17,
+      "velocity_usd": 101.21,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/iker"
     },
@@ -69,9 +69,9 @@
     {
       "slug": "promptwise",
       "name": "Promptwise",
-      "mrr_usd": 676.81,
+      "mrr_usd": 675.89,
       "age_months": 12.2,
-      "velocity_usd": 55.48,
+      "velocity_usd": 55.4,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/promptwise"
     },
@@ -87,9 +87,9 @@
     {
       "slug": "1lookup",
       "name": "1Lookup",
-      "mrr_usd": 2520.87,
+      "mrr_usd": 2507.77,
       "age_months": 59.1,
-      "velocity_usd": 42.65,
+      "velocity_usd": 42.43,
       "for_sale": true,
       "url": "https://trustmrr.com/startup/1lookup"
     },
@@ -123,38 +123,29 @@
     {
       "slug": "aisdr-inc",
       "name": "AiSDR INC.",
-      "mrr_usd": 1486.3,
-      "age_months": 41.2,
-      "velocity_usd": 36.08,
+      "mrr_usd": 1498.32,
+      "age_months": 41.3,
+      "velocity_usd": 36.28,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/aisdr-inc"
     },
     {
       "slug": "windmill-growth-llc",
       "name": "Windmill Growth, LLC",
-      "mrr_usd": 1092.45,
+      "mrr_usd": 1085.95,
       "age_months": 31.3,
-      "velocity_usd": 34.9,
+      "velocity_usd": 34.69,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/windmill-growth-llc"
     },
     {
       "slug": "bazzly",
       "name": "Bazzly",
-      "mrr_usd": 619.75,
+      "mrr_usd": 621.74,
       "age_months": 18.7,
-      "velocity_usd": 33.14,
+      "velocity_usd": 33.25,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/bazzly"
-    },
-    {
-      "slug": "rank-prompt",
-      "name": "Rank Prompt",
-      "mrr_usd": 562.56,
-      "age_months": 19.3,
-      "velocity_usd": 29.15,
-      "for_sale": false,
-      "url": "https://trustmrr.com/startup/rank-prompt"
     },
     {
       "slug": "dm-champ",
@@ -166,29 +157,38 @@
       "url": "https://trustmrr.com/startup/dm-champ"
     },
     {
+      "slug": "rank-prompt",
+      "name": "Rank Prompt",
+      "mrr_usd": 531.58,
+      "age_months": 19.3,
+      "velocity_usd": 27.54,
+      "for_sale": false,
+      "url": "https://trustmrr.com/startup/rank-prompt"
+    },
+    {
       "slug": "cometly",
       "name": "Cometly",
-      "mrr_usd": 1914.55,
+      "mrr_usd": 1912.81,
       "age_months": 73.9,
-      "velocity_usd": 25.91,
+      "velocity_usd": 25.88,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/cometly"
     },
     {
       "slug": "kolbo-ai",
       "name": "Kolbo.AI",
-      "mrr_usd": 580.92,
+      "mrr_usd": 584.95,
       "age_months": 23.2,
-      "velocity_usd": 25.04,
+      "velocity_usd": 25.21,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/kolbo-ai"
     },
     {
       "slug": "upscale-system-llc",
       "name": "Upscale System LLC",
-      "mrr_usd": 1074.67,
+      "mrr_usd": 1063.46,
       "age_months": 44.8,
-      "velocity_usd": 23.99,
+      "velocity_usd": 23.74,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/upscale-system-llc"
     },
@@ -204,17 +204,17 @@
     {
       "slug": "vidai-llc",
       "name": "Vid.AI",
-      "mrr_usd": 523.02,
-      "age_months": 26.9,
-      "velocity_usd": 19.44,
+      "mrr_usd": 525.76,
+      "age_months": 27.0,
+      "velocity_usd": 19.47,
       "for_sale": true,
       "url": "https://trustmrr.com/startup/vidai-llc"
     },
     {
       "slug": "post-bridge",
       "name": "POST BRIDGE",
-      "mrr_usd": 508.63,
-      "age_months": 26.7,
+      "mrr_usd": 510.5,
+      "age_months": 26.8,
       "velocity_usd": 19.05,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/post-bridge"
@@ -222,9 +222,9 @@
     {
       "slug": "podawaa",
       "name": "Podawaa",
-      "mrr_usd": 563.72,
+      "mrr_usd": 565.59,
       "age_months": 29.9,
-      "velocity_usd": 18.85,
+      "velocity_usd": 18.92,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/podawaa"
     },
@@ -232,26 +232,26 @@
       "slug": "aeo-engine",
       "name": "AEO Engine",
       "mrr_usd": 1722.02,
-      "age_months": 101.8,
-      "velocity_usd": 16.92,
+      "age_months": 101.9,
+      "velocity_usd": 16.9,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/aeo-engine"
     },
     {
       "slug": "codedex",
       "name": "Cod\u00e9dex",
-      "mrr_usd": 778.67,
+      "mrr_usd": 777.24,
       "age_months": 49.5,
-      "velocity_usd": 15.73,
+      "velocity_usd": 15.7,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/codedex"
     },
     {
       "slug": "brand-on-demand-inc",
       "name": "Brand On Demand, Inc.",
-      "mrr_usd": 1744.08,
+      "mrr_usd": 1741.34,
       "age_months": 114.4,
-      "velocity_usd": 15.25,
+      "velocity_usd": 15.22,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/brand-on-demand-inc"
     },
@@ -259,33 +259,33 @@
       "slug": "rankai",
       "name": "RankAI",
       "mrr_usd": 565.32,
-      "age_months": 42.7,
-      "velocity_usd": 13.24,
+      "age_months": 42.8,
+      "velocity_usd": 13.21,
       "for_sale": false,
       "url": "https://trustmrr.com/startup/rankai"
     },
     {
       "slug": "conductor",
       "name": "Conductor",
-      "mrr_usd": 597.69,
+      "mrr_usd": 602.98,
       "age_months": 52.8,
-      "velocity_usd": 11.32,
+      "velocity_usd": 11.42,
       "for_sale": true,
       "url": "https://trustmrr.com/startup/conductor"
     },
     {
       "slug": "gigradar",
       "name": "GigRadar",
-      "mrr_usd": 643.89,
+      "mrr_usd": 640.56,
       "age_months": 62.1,
-      "velocity_usd": 10.37,
+      "velocity_usd": 10.31,
       "for_sale": true,
       "url": "https://trustmrr.com/startup/gigradar"
     },
     {
       "slug": "project-a",
       "name": "Project A",
-      "mrr_usd": 692.5,
+      "mrr_usd": 695.91,
       "age_months": null,
       "velocity_usd": null,
       "for_sale": true,
